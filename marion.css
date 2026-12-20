@@ -86,7 +86,7 @@ img {
 
 /* On smaller screens, make each item take full width */
 @media only screen and (max-width: 768px) {
-    .header, .olive {
+    .header, .marion {
         flex: 0 0 100%; /* Ensure one per row */
         max-width: 100%; /* Ensure no extra spaces */
         margin: 5px 0; /* Remove left/right margin */
